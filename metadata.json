@@ -1,0 +1,6 @@
+{
+  "name": "ATR 72 Fuel",
+  "description": "ATR 72 fuel quantity manual check nomogram and fuel probe trace diagnostic tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

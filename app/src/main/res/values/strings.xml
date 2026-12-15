@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ATR 72 Fuel</string>
+    <string name="export_picker_unavailable">No file manager is available on this device to save the PNG.</string>
+    <string name="export_retry">Generate the result image first before downloading.</string>
+    <string name="export_failed">Could not save the PNG image.</string>
+    <string name="export_saved">Saved PNG image to device.</string>
+    <string name="home_kicker">ATR 72 · ATA 28 FUEL</string>
+    <string name="home_title">Fuel Indication Troubleshooting</string>
+    <string name="home_subtitle">Inspection and fault-isolation suite for wing fuel indication.</string>
+    <string name="home_hero_caption">Wing Tank MMI &amp; Probe Diagnostics</string>
+    <string name="home_hero_subcaption">Offline chart reading, curve interpolation, and PNG report export</string>
+    <string name="home_hero_cd">ATR 72 twin-turboprop technical blueprint showing wing fuel tank indicator lines</string>
+    <string name="home_section_title">Select a tool</string>
+    <string name="home_section_badge">3 tools</string>
+    <string name="home_manual_check_title">Quantity Manual Check</string>
+    <string name="home_manual_check_desc">Perform a manual fuel quantity check using the master magnetic indicator.</string>
+    <string name="home_probe_trace_title">Fuel Probe Trace</string>
+    <string name="home_probe_trace_desc">Trace fluctuating fuel indications to the probe, harness, and connector.</string>
+    <string name="home_picture_title">Picture</string>
+    <string name="home_picture_desc">View the ATR 72 fuel tank monitoring diagram and wing probe layout.</string>
+    <string name="picture_screen_title">Fuel Tank Picture</string>
+    <string name="picture_screen_subtitle">Fuel tank monitoring, 204QT control unit, and probe locations.</string>
+    <string name="picture_schematic_cd">ATR 72 fuel tank monitoring and probe schematic diagram</string>
+    <string name="home_footer_note">Training &amp; chart-reading aid. Verify results against applicable ATR maintenance data.</string>
+    <string name="theme_light_label">Light</string>
+    <string name="theme_dark_label">Dark</string>
+</resources>
